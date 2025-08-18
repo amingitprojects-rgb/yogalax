@@ -216,10 +216,9 @@ h1, h2, h3, h4, h5, h6{
 .goToYoga-box-text{
     position: absolute;
     transform: translate(-50%, -50%);
-    left: 65%;
+    left: 50%;
     top: 50%;
-    width: 100%;
-    margin: 0 auto;
+    /* width: 100%; */
 }
 
 .goToYoga-box-text h2{
@@ -547,7 +546,7 @@ h1, h2, h3, h4, h5, h6{
     background-size: cover;
     width: 100%;
     height: 50vh;
-    opacity: .8;
+    opacity: 0.8;
 }
 
 .satatistics-position{
